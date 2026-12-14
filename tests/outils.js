@@ -61,3 +61,15 @@ export const recipes = [
   { name: "Salade grecque", prepTimeMinutes: 15, cookTimeMinutes: 0 },
   { name: "Lasagnes", prepTimeMinutes: 30, cookTimeMinutes: 45 }
 ];
+
+// Dans Node, node --test lance les vérifications qui n’ont pas besoin de la page.
+// Dans le navigateur, cette fonction ne fait rien : la page « Vérifier mes exercices » s’en charge.
+export async function runInNode(checks, needsPage = false) {
+  if (typeof document !== "undefined") return;
+  const { test } = await import("node:test");
+  for (const check of checks) {
+    const name = check.name + (check.bonus ? " (bonus)" : "");
+    const options = needsPage ? { skip: "exercice à vérifier dans la page « Vérifier mes exercices »" } : {};
+    test(name, options, () => check.run());
+  }
+}

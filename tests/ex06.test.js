@@ -1,5 +1,5 @@
 import { filterByName as exercise } from "../exercices/ex06.js";
-import { assertEqual, names, recipes } from "./outils.js";
+import { assertEqual, names, recipes, runInNode } from "./outils.js";
 
 export const checks = [
   {
@@ -13,3 +13,5 @@ export const checks = [
     }
   }
 ];
+
+await runInNode(checks);

@@ -63,6 +63,8 @@ Faites les exercices dans l’ordre. La consigne complète, avec des exemples et
 
 Sur la page du carnet, cliquez sur **Vérifier mes exercices**. La page lance les tests de tous les exercices et affiche chaque vérification avec ses points : ✓ si elle réussit, ✗ et la différence entre le résultat attendu et le vôtre si elle échoue. Après chaque modification enregistrée, rechargez cette page.
 
+Dans le terminal, `node --test` lance aussi les tests des exercices 01, 02, 04, 06 et 07, par exemple `node --test tests/ex01.test.js`. Les exercices 03 et 05 modifient la page : Node les signale comme ignorés, et seule la page « Vérifier mes exercices » les teste.
+
 Ces tests couvrent tous les points du barème, avec les recettes du sujet. La notation relance les mêmes vérifications avec d’autres recettes : un code qui écrit les réponses en dur perd les points.
 
 **Essais dans la page.**

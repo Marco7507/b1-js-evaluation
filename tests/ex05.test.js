@@ -1,6 +1,6 @@
 import { startPage as exercise } from "../exercices/ex05.js";
 import { filterByTime } from "../exercices/ex02.js";
-import { assertEqual, clickCheck, names, recipes, setTime, settle, text } from "./outils.js";
+import { assertEqual, clickCheck, names, recipes, setTime, settle, text, runInNode } from "./outils.js";
 
 // Lance startPage avec un chargement et un affichage contrôlés, et note chaque affichage.
 async function start() {
@@ -65,3 +65,5 @@ export const checks = [
     }
   }
 ];
+
+await runInNode(checks, true);

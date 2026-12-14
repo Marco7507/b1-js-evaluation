@@ -1,5 +1,5 @@
 import { formatRecipe as exercise } from "../exercices/ex01.js";
-import { assertEqual } from "./outils.js";
+import { assertEqual, runInNode } from "./outils.js";
 
 export const checks = [
   {
@@ -18,3 +18,5 @@ export const checks = [
     }
   }
 ];
+
+await runInNode(checks);

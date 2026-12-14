@@ -1,5 +1,5 @@
 import { loadRecipes as exercise } from "../exercices/ex04.js";
-import { assertEqual, recordFetch } from "./outils.js";
+import { assertEqual, recordFetch, runInNode } from "./outils.js";
 
 const answer = { recipes: [{ name: "Crêpes", prepTimeMinutes: 10, cookTimeMinutes: 20 }], total: 1, skip: 0, limit: 1 };
 
@@ -39,3 +39,5 @@ export const checks = [
     }
   }
 ];
+
+await runInNode(checks);

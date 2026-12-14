@@ -1,5 +1,5 @@
 import { sortByTime as exercise } from "../exercices/ex07.js";
-import { assertEqual, names } from "./outils.js";
+import { assertEqual, names, runInNode } from "./outils.js";
 
 export const checks = [
   {
@@ -17,3 +17,5 @@ export const checks = [
     }
   }
 ];
+
+await runInNode(checks);
